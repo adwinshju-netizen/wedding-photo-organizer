@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wedding-photo-organizer"
+version = "0.1.0"
+description = "Organize wedding/event photos into YYYY-MM-DD/camera folders using EXIF dates. Dry-run by default, originals never touched."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Edwin Shaju" }]
+keywords = ["photography", "exif", "photo-organizer", "wedding"]
+
+[project.scripts]
+wedding-photo-organizer = "wedding_photo_organizer.cli:main"
+
+[tool.setuptools]
+packages = ["wedding_photo_organizer"]
